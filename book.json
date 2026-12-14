@@ -1,0 +1,32 @@
+[
+    {
+        "Name": "book",
+        "Author": "sire",
+        "Price": 250,
+        "Value": 60
+    },
+    {
+        "Name": "basic python",
+        "Author": "mash",
+        "Price": 2000,
+        "Value": 45
+    },
+    {
+        "Name": "lovers",
+        "Author": "Shong",
+        "Price": 400,
+        "Value": 44
+    },
+    {
+        "Name": "k-drama",
+        "Author": "yoonjun",
+        "Price": 700,
+        "Value": 78
+    },
+    {
+        "Name": "joker",
+        "Author": "jak",
+        "Price": 450,
+        "Value": 34
+    }
+]
